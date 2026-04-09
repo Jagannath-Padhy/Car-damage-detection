@@ -1,0 +1,27 @@
+# CarDD YOLO Inference Requirements
+# Core dependencies for car damage detection
+
+# YOLO and computer vision
+ultralytics>=8.0.0
+opencv-python>=4.5.0
+torch>=1.11.0
+torchvision>=0.12.0
+numpy>=1.21.0
+Pillow>=8.0.0
+
+# Data handling and utilities
+pathlib2>=2.3.0
+typing-extensions>=4.0.0
+pyyaml>=6.0
+
+# Optional: Web interface
+streamlit>=1.28.0
+
+# Optional: Progress bars and logging
+tqdm>=4.64.0
+
+# Optional: JSON and data processing
+pandas>=1.3.0
+
+# System utilities
+psutil>=5.8.0

@@ -1,0 +1,10 @@
+CarDD_release
+cardd_yolo
+car-damage-instance-segmentation/CarDD_YOLO_SEG
+*/input_images
+*/output
+*/runs
+*/weights
+*/models
+.claude
+CLAUDE.md
